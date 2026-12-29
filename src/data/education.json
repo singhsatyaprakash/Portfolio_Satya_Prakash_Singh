@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "degree": "Bachelor of Technology",
+    "specialization": "Computer Science and Engineering",
+    "shortName": "B.Tech CSE",
+    "institution": "Graphic Era Hill University",
+    "location": "Dehradun, Uttarakhand, India",
+    "startYear": 2023,
+    "endYear": null,
+    "expectedGraduationYear": 2027,
+    "duration": "2023 - Present",
+    "status": "Ongoing",
+    "grade": {
+      "type": "CGPA",
+      "value": 8.83,
+      "maxValue": 10,
+      "display": "8.83 / 10"
+    },
+    "description": "Pursuing a Bachelor of Technology in Computer Science and Engineering with interests in software development, cloud computing, artificial intelligence and problem-solving.",
+    "coursework": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Operating Systems",
+      "Computer Networks",
+      "Design and Analysis of Algorithms",
+      "Software Engineering",
+      "Theory of Computation",
+      "Computer Organization and Architecture"
+    ],
+    "highlights": [
+      "Maintained a CGPA of 8.83",
+      "Qualified GATE 2026",
+      "Developed multiple software development projects",
+      "Solved 840+ problems on LeetCode"
+    ],
+    "icon": "GraduationCap",
+    "color": "indigo",
+    "logo": "",
+    "institutionUrl": "",
+    "documents": []
+  },
+  {
+    "id": 2,
+    "degree": "Intermediate",
+    "specialization": null,
+    "shortName": "Class XII",
+    "institution": "Deoria Sr. Sec. School",
+    "location": "Deoria, Uttar Pradesh, India",
+    "startYear": null,
+    "endYear": 2022,
+    "expectedGraduationYear": null,
+    "duration": "2022",
+    "status": "Completed",
+    "grade": {
+      "type": "Percentage",
+      "value": 87,
+      "maxValue": 100,
+      "display": "87%"
+    },
+    "description": "Completed senior secondary education at Deoria Senior Secondary School.",
+    "coursework": [],
+    "highlights": [
+      "Successfully completed Class XII",
+      "Secured 87% in intermediate examinations"
+    ],
+    "icon": "School",
+    "color": "emerald",
+    "logo": "",
+    "institutionUrl": "",
+    "documents": []
+  },
+  {
+    "id": 3,
+    "degree": "Matriculation",
+    "specialization": null,
+    "shortName": "Class X",
+    "institution": "Navjeevan Mission School",
+    "location": "Deoria, Uttar Pradesh, India",
+    "startYear": null,
+    "endYear": 2020,
+    "expectedGraduationYear": null,
+    "duration": "2020",
+    "status": "Completed",
+    "grade": {
+      "type": "Percentage",
+      "value": 82.9,
+      "maxValue": 100,
+      "display": "82.90%"
+    },
+    "description": "Completed secondary school education at Navjeevan Mission School.",
+    "coursework": [],
+    "highlights": [
+      "Successfully completed Class X",
+      "Secured 82.90% in matriculation examinations"
+    ],
+    "icon": "BookOpen",
+    "color": "amber",
+    "logo": "",
+    "institutionUrl": "",
+    "documents": []
+  }
+]

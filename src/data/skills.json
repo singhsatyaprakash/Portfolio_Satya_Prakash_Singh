@@ -1,0 +1,183 @@
+[
+  {
+    "id": 1,
+    "category": "Programming Languages",
+    "icon": "Code2",
+    "description": "Programming languages used for software development, problem-solving and application development.",
+    "color": "blue",
+    "skills": ["C", "C++", "JavaScript", "Python"]
+  },
+  {
+    "id": 2,
+    "category": "Frontend Development",
+    "icon": "Monitor",
+    "description": "Building responsive, interactive and user-friendly web applications.",
+    "color": "indigo",
+    "skills": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "React Router",
+      "Responsive Web Design"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Backend Development",
+    "icon": "Server",
+    "description": "Developing server-side applications, APIs and real-time communication systems.",
+    "color": "emerald",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Socket.IO",
+      "WebRTC",
+      "PeerJS",
+      "API Integration"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Databases",
+    "icon": "Database",
+    "description": "Working with relational and NoSQL databases for application data management.",
+    "color": "orange",
+    "skills": [
+      "MongoDB",
+      "MongoDB Atlas",
+      "Mongoose",
+      "SQL",
+      "MySQL",
+      "Amazon DynamoDB",
+      "Database Design"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Cloud Computing",
+    "icon": "Cloud",
+    "description": "Cloud infrastructure, scalable application architecture and cloud-based content delivery.",
+    "color": "sky",
+    "skills": [
+      "Amazon Web Services",
+      "AWS S3",
+      "AWS CloudFront",
+      "Cloud Infrastructure",
+      "Infrastructure as Code",
+      "Cloud Storage",
+      "Content Delivery Networks"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "DevOps & Infrastructure",
+    "icon": "Container",
+    "description": "Application containerization, deployment workflows and infrastructure automation.",
+    "color": "violet",
+    "skills": [
+      "Docker",
+      "CI/CD",
+      "Git",
+      "GitHub",
+      "Infrastructure Automation",
+      "Version Control"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Artificial Intelligence & LLMs",
+    "icon": "BrainCircuit",
+    "description": "Exploring intelligent applications, large language models and modern AI architectures.",
+    "color": "purple",
+    "skills": [
+      "LLM Fundamentals",
+      "Prompt Engineering",
+      "Retrieval-Augmented Generation (RAG)",
+      "Agentic AI",
+      "Model Context Protocol (MCP)",
+      "LLM Applications"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Machine Learning & Data Science",
+    "icon": "Brain",
+    "description": "Developing machine learning applications for classification, text processing and data analysis.",
+    "color": "pink",
+    "skills": [
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "NLTK",
+      "Natural Language Processing",
+      "TF-IDF",
+      "K-Nearest Neighbors",
+      "Decision Trees",
+      "OpenCV",
+      "Streamlit"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Security & Authentication",
+    "icon": "ShieldCheck",
+    "description": "Implementing application authentication, authorization and access control mechanisms.",
+    "color": "red",
+    "skills": [
+      "Authentication",
+      "Authorization",
+      "JSON Web Tokens (JWT)",
+      "Role-Based Access Control (RBAC)",
+      "Password Hashing",
+      "Protected Routes",
+      "Biometric Authentication"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Monitoring & Observability",
+    "icon": "Activity",
+    "description": "Understanding application health, system behavior and operational visibility.",
+    "color": "cyan",
+    "skills": ["Monitoring", "Logging", "Observability"]
+  },
+  {
+    "id": 11,
+    "category": "Computer Science Fundamentals",
+    "icon": "GraduationCap",
+    "description": "Core computer science concepts supporting software engineering and problem-solving.",
+    "color": "amber",
+    "skills": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Operating Systems",
+      "Computer Networks",
+      "Design and Analysis of Algorithms",
+      "Software Engineering",
+      "Problem Solving"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Development Tools",
+    "icon": "Wrench",
+    "description": "Tools used for application development, debugging and technical experimentation.",
+    "color": "slate",
+    "skills": [
+      "Visual Studio Code",
+      "Git",
+      "GitHub",
+      "Vite",
+      "npm",
+      "Jupyter Notebook",
+      "MongoDB Shell",
+      "MySQL CLI"
+    ]
+  }
+]

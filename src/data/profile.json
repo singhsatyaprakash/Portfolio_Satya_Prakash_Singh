@@ -1,0 +1,180 @@
+{
+  "name": "Satya Prakash Singh",
+  "firstName": "Satya",
+  "lastName": "Prakash Singh",
+  "brandName": "Satya.",
+  "role": "Software Developer",
+  "tagline": "Software Developer | Cloud & AI Enthusiast",
+  "roles": [
+    "Software Developer",
+    "Full Stack Developer",
+    "Cloud Computing Enthusiast",
+    "DevOps Enthusiast",
+    "AI & LLM Enthusiast",
+    "Problem Solver"
+  ],
+  "introduction": "I'm Satya Prakash Singh, a Computer Science and Engineering student passionate about building scalable, efficient and meaningful digital solutions.",
+  "about": [
+    "I am currently pursuing a Bachelor of Technology in Computer Science and Engineering at Graphic Era Hill University, Dehradun.",
+    "My technical interests include full-stack development, cloud computing, DevOps, artificial intelligence and large language models.",
+    "I enjoy solving complex problems, exploring emerging technologies and transforming ideas into practical software applications.",
+    "My goal is to grow as a software engineer while contributing to innovative, reliable and scalable technology solutions."
+  ],
+  "contact": {
+    "email": "singhsatyaprakash70675@gmail.com",
+    "phone": "",
+    "location": {
+      "city": "Deoria",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "display": "Deoria, Uttar Pradesh, India"
+    },
+    "timezone": "Asia/Kolkata"
+  },
+  "assets": {
+    "profileImage": "/images/Satya_Prakash_Singh_Profile.jpg",
+    "resume": "/Satya_Prakash_Singh_Resume.pdf",
+    "resumeFileName": "Satya_Prakash_Singh_Resume.pdf",
+    "favicon": "/favicon.svg",
+    "coverImage": ""
+  },
+  "socialLinks": [
+    {
+      "id": 1,
+      "name": "GitHub",
+      "username": "",
+      "url": "",
+      "icon": "Github",
+      "color": "slate"
+    },
+    {
+      "id": 2,
+      "name": "LinkedIn",
+      "username": "",
+      "url": "",
+      "icon": "Linkedin",
+      "color": "blue"
+    },
+    {
+      "id": 3,
+      "name": "LeetCode",
+      "username": "",
+      "url": "",
+      "icon": "Code2",
+      "color": "orange"
+    },
+    {
+      "id": 4,
+      "name": "Email",
+      "username": "singhsatyaprakash70675@gmail.com",
+      "url": "mailto:singhsatyaprakash70675@gmail.com",
+      "icon": "Mail",
+      "color": "indigo"
+    }
+  ],
+  "expertise": [
+    {
+      "id": 1,
+      "title": "Full Stack Development",
+      "description": "Building responsive web applications, scalable backend services and integrated database solutions.",
+      "icon": "Code2",
+      "color": "indigo"
+    },
+    {
+      "id": 2,
+      "title": "Cloud Computing",
+      "description": "Exploring cloud infrastructure, AWS services, cloud storage and scalable content delivery.",
+      "icon": "Cloud",
+      "color": "sky"
+    },
+    {
+      "id": 3,
+      "title": "DevOps & Infrastructure",
+      "description": "Working with containerization, CI/CD, version control and infrastructure automation.",
+      "icon": "Container",
+      "color": "emerald"
+    },
+    {
+      "id": 4,
+      "title": "Artificial Intelligence & LLMs",
+      "description": "Exploring machine learning, large language models, RAG, agentic AI and intelligent applications.",
+      "icon": "BrainCircuit",
+      "color": "violet"
+    }
+  ],
+  "interests": [
+    "Software Engineering",
+    "Full Stack Development",
+    "Cloud Architecture",
+    "DevOps",
+    "Artificial Intelligence",
+    "Agentic AI",
+    "System Design",
+    "Competitive Programming",
+    "Open Source Development"
+  ],
+  "careerGoals": [
+    {
+      "id": 1,
+      "title": "Professional Software Engineering",
+      "description": "Gain industry experience by contributing to reliable and scalable software systems.",
+      "icon": "BriefcaseBusiness"
+    },
+    {
+      "id": 2,
+      "title": "Cloud & DevOps Expertise",
+      "description": "Develop deeper expertise in cloud architecture, infrastructure automation and deployment workflows.",
+      "icon": "Cloud"
+    },
+    {
+      "id": 3,
+      "title": "AI-Powered Applications",
+      "description": "Build intelligent software applications using modern AI technologies and large language models.",
+      "icon": "BrainCircuit"
+    },
+    {
+      "id": 4,
+      "title": "Continuous Learning",
+      "description": "Continuously improve technical knowledge, system design capabilities and problem-solving skills.",
+      "icon": "BookOpen"
+    }
+  ],
+  "availability": {
+    "showStatus": false,
+    "status": "",
+    "openToWork": null,
+    "openToCollaboration": null,
+    "preferredRoles": [
+      "Software Engineer",
+      "Full Stack Developer",
+      "Backend Developer",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "AI Application Developer"
+    ]
+  },
+  "seo": {
+    "title": "Satya Prakash Singh | Software Developer Portfolio",
+    "description": "Explore the projects, technical skills, achievements, certifications and professional journey of Satya Prakash Singh.",
+    "keywords": [
+      "Satya Prakash Singh",
+      "Software Developer",
+      "Full Stack Developer",
+      "Cloud Computing",
+      "DevOps",
+      "Artificial Intelligence",
+      "React",
+      "MERN Stack",
+      "AWS",
+      "Computer Science Engineering"
+    ],
+    "siteUrl": "",
+    "ogImage": ""
+  },
+  "footer": {
+    "copyrightName": "Satya Prakash Singh",
+    "developerName": "Satya",
+    "technologies": ["React", "Vite", "Tailwind CSS", "Framer Motion"],
+    "message": "Designed and developed using modern web technologies."
+  }
+}

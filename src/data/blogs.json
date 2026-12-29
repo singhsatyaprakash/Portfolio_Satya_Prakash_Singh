@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "slug": "",
+    "title": "",
+    "excerpt": "",
+    "category": "",
+    "tags": [],
+    "status": "Draft",
+    "featured": false,
+    "publishedDate": null,
+    "updatedDate": null,
+    "readingTime": 0,
+    "author": {
+      "name": "Satya Prakash Singh",
+      "image": "/images/Satya_Prakash_Singh_Profile.jpg"
+    },
+    "coverImage": "",
+    "content": "",
+    "references": [],
+    "relatedBlogs": [],
+    "seo": {
+      "title": "",
+      "description": "",
+      "keywords": []
+    }
+  }
+]

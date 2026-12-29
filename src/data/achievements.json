@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "slug": "gate-2026-qualified",
+    "title": "GATE 2026 Qualified",
+    "subtitle": "Graduate Aptitude Test in Engineering",
+    "category": "Academic",
+    "organization": "GATE",
+    "year": 2026,
+    "date": null,
+    "displayDate": "2026",
+    "description": "Successfully qualified the Graduate Aptitude Test in Engineering (GATE) 2026, demonstrating knowledge of engineering and computer science fundamentals.",
+    "highlights": [
+      "Qualified GATE 2026",
+      "Strong computer science fundamentals",
+      "Analytical and problem-solving skills"
+    ],
+    "metrics": [],
+    "icon": "GraduationCap",
+    "color": "indigo",
+    "image": "",
+    "documentUrl": "",
+    "verificationUrl": "",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "slug": "leetcode-problem-solving",
+    "title": "840+ Problems Solved on LeetCode",
+    "subtitle": "Data Structures and Algorithms",
+    "category": "Competitive Programming",
+    "organization": "LeetCode",
+    "year": null,
+    "date": null,
+    "displayDate": "Ongoing",
+    "description": "Solved more than 840 coding problems on LeetCode, strengthening algorithmic thinking, problem-solving abilities and understanding of data structures.",
+    "highlights": [
+      "840+ coding problems solved",
+      "Consistent algorithmic problem-solving practice",
+      "Experience with multiple data structures",
+      "Optimized algorithm design"
+    ],
+    "metrics": [
+      {
+        "label": "Problems Solved",
+        "value": 840,
+        "suffix": "+",
+        "displayValue": "840+"
+      }
+    ],
+    "icon": "Code2",
+    "color": "orange",
+    "image": "",
+    "documentUrl": "",
+    "verificationUrl": "",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "slug": "leetcode-contest-rating",
+    "title": "LeetCode Contest Performance",
+    "subtitle": "Competitive Programming Achievement",
+    "category": "Competitive Programming",
+    "organization": "LeetCode",
+    "year": null,
+    "date": null,
+    "displayDate": "Ongoing",
+    "description": "Achieved a contest rating of 1600 and a recorded global rank of 58,731 on LeetCode.",
+    "highlights": [
+      "Contest rating of 1600",
+      "Recorded global rank of 58,731",
+      "Competitive programming participation",
+      "Time-constrained problem-solving"
+    ],
+    "metrics": [
+      {
+        "label": "Contest Rating",
+        "value": 1600,
+        "suffix": "",
+        "displayValue": "1600"
+      },
+      {
+        "label": "Global Rank",
+        "value": 58731,
+        "suffix": "",
+        "displayValue": "58,731"
+      }
+    ],
+    "icon": "Trophy",
+    "color": "amber",
+    "image": "",
+    "documentUrl": "",
+    "verificationUrl": "",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "slug": "academic-performance",
+    "title": "8.83 Academic CGPA",
+    "subtitle": "Bachelor of Technology in Computer Science",
+    "category": "Academic",
+    "organization": "Graphic Era Hill University",
+    "year": null,
+    "date": null,
+    "displayDate": "2023 - Present",
+    "description": "Maintained an academic CGPA of 8.83 out of 10 while pursuing Computer Science and Engineering at Graphic Era Hill University.",
+    "highlights": [
+      "8.83 out of 10 CGPA",
+      "Computer Science and Engineering",
+      "Academic and technical project development"
+    ],
+    "metrics": [
+      {
+        "label": "CGPA",
+        "value": 8.83,
+        "suffix": "/10",
+        "displayValue": "8.83/10"
+      }
+    ],
+    "icon": "Award",
+    "color": "emerald",
+    "image": "",
+    "documentUrl": "",
+    "verificationUrl": "",
+    "featured": false
+  }
+]

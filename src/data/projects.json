@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "slug": "yogsphere",
+    "title": "YogSphere",
+    "subtitle": "Digital Ecosystem for Yoga Education",
+    "category": "Full Stack",
+    "status": "Ongoing",
+    "featured": true,
+    "startDate": "2026-05",
+    "endDate": null,
+    "duration": "May 2026 - Present",
+    "shortDescription": "A digital yoga education platform offering online courses, structured learning content and automated student certification.",
+    "description": "YogSphere is a digital ecosystem designed to simplify yoga education through online courses, structured learning resources, cloud-based video delivery and automated certification.",
+    "technologies": [
+      "AWS S3",
+      "AWS CloudFront",
+      "Cloud Computing",
+      "Web Development",
+      "Certificate Automation"
+    ],
+    "features": [
+      "Online yoga courses",
+      "Structured learning content",
+      "Cloud-based video storage",
+      "Video delivery using AWS CloudFront",
+      "Automated certificate generation",
+      "Certificate verification system"
+    ],
+    "architecture": [
+      "Web application interface",
+      "Cloud-based media storage",
+      "Content delivery network",
+      "Certificate generation and verification system"
+    ],
+    "challenges": [
+      "Efficient delivery of video content",
+      "Organizing structured educational resources",
+      "Automating certificate management"
+    ],
+    "outcomes": [
+      "Centralized digital yoga education platform",
+      "Cloud-based video content delivery",
+      "Automated certification workflow"
+    ],
+    "futureScope": [
+      "Personalized course recommendations",
+      "Student progress analytics",
+      "Mobile application integration",
+      "Multilingual learning content"
+    ],
+    "thumbnail": "",
+    "screenshots": [],
+    "githubUrl": "",
+    "liveUrl": "",
+    "documentationUrl": ""
+  },
+  {
+    "id": 2,
+    "slug": "arogyam",
+    "title": "Arogyam",
+    "subtitle": "Digital Healthcare Platform",
+    "category": "Full Stack",
+    "status": "Completed",
+    "featured": true,
+    "startDate": "2026-01",
+    "endDate": "2026-05",
+    "duration": "January 2026 - May 2026",
+    "shortDescription": "A MERN-based healthcare platform enabling appointment booking, real-time messaging and video consultations.",
+    "description": "Arogyam is a digital healthcare platform designed to connect patients and healthcare professionals through appointment management, real-time communication and virtual consultations.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Socket.IO",
+      "WebRTC",
+      "PeerJS",
+      "JWT",
+      "RBAC"
+    ],
+    "features": [
+      "Online appointment booking",
+      "Doctor and patient authentication",
+      "Real-time messaging",
+      "Video consultations",
+      "JWT-based authentication",
+      "Role-based access control"
+    ],
+    "architecture": [
+      "React frontend",
+      "Node.js and Express.js backend",
+      "MongoDB database",
+      "Socket.IO communication layer",
+      "WebRTC and PeerJS video communication",
+      "JWT authentication and authorization"
+    ],
+    "challenges": [
+      "Managing real-time communication",
+      "Establishing peer-to-peer video connections",
+      "Implementing secure role-based access",
+      "Managing appointment workflows"
+    ],
+    "outcomes": [
+      "Integrated appointment booking system",
+      "Real-time doctor-patient communication",
+      "Virtual healthcare consultation functionality",
+      "Role-based access management"
+    ],
+    "futureScope": [
+      "Digital prescription management",
+      "Electronic health records",
+      "Appointment reminders",
+      "AI-powered healthcare assistance",
+      "Mobile application integration"
+    ],
+    "thumbnail": "",
+    "screenshots": [],
+    "githubUrl": "",
+    "liveUrl": "",
+    "documentationUrl": ""
+  },
+  {
+    "id": 3,
+    "slug": "smart-vote",
+    "title": "Smart Vote",
+    "subtitle": "Face Recognition Voting System",
+    "category": "Artificial Intelligence",
+    "status": "Completed",
+    "featured": false,
+    "startDate": "2025-02",
+    "endDate": "2025-05",
+    "duration": "February 2025 - May 2025",
+    "shortDescription": "A face recognition-based voting system achieving over 95% authentication accuracy across 50+ simulated test users.",
+    "description": "Smart Vote is a voting system prototype that integrates facial recognition with voter authentication to help prevent duplicate voting and unauthorized access.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Tailwind CSS",
+      "OpenCV",
+      "DNN Face Recognition",
+      "REST APIs"
+    ],
+    "features": [
+      "Face recognition-based voter authentication",
+      "Voter registration and login",
+      "Election management",
+      "Candidate management",
+      "Duplicate vote prevention",
+      "Election result management",
+      "Admin and voter interfaces"
+    ],
+    "architecture": [
+      "React and Tailwind CSS frontend",
+      "Node.js and Express.js backend",
+      "MongoDB Atlas database",
+      "Face recognition authentication module",
+      "REST API communication"
+    ],
+    "challenges": [
+      "Facial recognition under varying lighting conditions",
+      "Managing authentication accuracy",
+      "Preventing duplicate voting",
+      "Maintaining voter authentication workflows"
+    ],
+    "outcomes": [
+      "Over 95% authentication accuracy in simulated testing",
+      "Tested with more than 50 simulated users",
+      "Face recognition-based voter verification",
+      "Duplicate voting prevention mechanism"
+    ],
+    "futureScope": [
+      "Facial liveness detection",
+      "Multi-factor authentication",
+      "Independent security auditing",
+      "Improved biometric data protection",
+      "Large-scale performance testing"
+    ],
+    "thumbnail": "",
+    "screenshots": [],
+    "githubUrl": "",
+    "liveUrl": "",
+    "documentationUrl": ""
+  },
+  {
+    "id": 4,
+    "slug": "resume-job-categorization",
+    "title": "AI-Powered Resume Job Categorization",
+    "subtitle": "Machine Learning Resume Screening System",
+    "category": "Machine Learning",
+    "status": "Completed",
+    "featured": false,
+    "startDate": "2024-09",
+    "endDate": "2024-12",
+    "duration": "September 2024 - December 2024",
+    "shortDescription": "A machine learning application that automatically categorizes resumes into relevant job categories with approximately 98% classification accuracy.",
+    "description": "An AI-powered resume screening application that uses natural language processing and machine learning techniques to analyze resume content and predict suitable job categories.",
+    "technologies": [
+      "Python",
+      "Streamlit",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "NLTK",
+      "TF-IDF",
+      "K-Nearest Neighbors",
+      "Decision Tree"
+    ],
+    "features": [
+      "Resume document upload",
+      "Automated text extraction",
+      "Natural language processing",
+      "Text preprocessing and cleaning",
+      "TF-IDF feature extraction",
+      "Machine learning-based job categorization",
+      "Interactive prediction interface"
+    ],
+    "architecture": [
+      "Streamlit user interface",
+      "Resume text extraction module",
+      "NLP preprocessing pipeline",
+      "TF-IDF vectorization",
+      "Trained machine learning classification model",
+      "Job category prediction"
+    ],
+    "challenges": [
+      "Processing unstructured resume content",
+      "Handling different document formats",
+      "Removing irrelevant textual information",
+      "Improving classification across job categories"
+    ],
+    "outcomes": [
+      "Approximately 98% classification accuracy",
+      "Automated resume job categorization",
+      "Interactive machine learning web application",
+      "Reduced manual effort in initial resume classification"
+    ],
+    "futureScope": [
+      "Multilingual resume processing",
+      "Named entity recognition",
+      "Skill extraction and analysis",
+      "Job recommendation system",
+      "Recruitment platform integration",
+      "Advanced transformer-based classification"
+    ],
+    "thumbnail": "",
+    "screenshots": [],
+    "githubUrl": "",
+    "liveUrl": "",
+    "documentationUrl": ""
+  }
+]
