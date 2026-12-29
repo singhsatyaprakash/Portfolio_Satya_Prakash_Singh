@@ -4,16 +4,16 @@ import { Routes, Route } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 
 // Pages
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Skills from "./pages/Skills";
-import Projects from "./pages/Projects";
-import ProjectDetails from "./pages/ProjectDetails";
-import Journey from "./pages/Journey";
-import Achievements from "./pages/Achievements";
-import Blogs from "./pages/Blogs";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
+import Home from "./pages/Home.jsx";
+import About from "./pages/About.jsx";
+import Skills from "./pages/Skills.jsx";
+import Projects from "./pages/Projects.jsx";
+import ProjectDetails from "./pages/ProjectDetails.jsx";
+import Journey from "./pages/Journey.jsx";
+import Achievements from "./pages/Achievements.jsx";
+import Blogs from "./pages/Blogs.jsx";
+import Contact from "./pages/Contact.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
 const App = () => {
   return (
