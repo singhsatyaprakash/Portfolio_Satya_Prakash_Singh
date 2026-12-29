@@ -21,7 +21,7 @@ import {
   Image,
 } from "lucide-react";
 
-// ================= CERTIFICATIONS DATA =================
+// ================= CERTIFICATIONS DATA =====================
 
 // Add certificate images, PDF files and verification URLs
 // when they become available.
